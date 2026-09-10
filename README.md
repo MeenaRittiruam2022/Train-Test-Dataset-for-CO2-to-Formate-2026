@@ -21,7 +21,7 @@ The collected information was organized into a structured format containing:
 
 Two separate datasets are provided because formate Faradaic efficiency (FEFormate) and current density (j) were not reported for every experimental condition:
 
-1. **FEFormate dataset** — 585 experimental records
+1. **FE_Formate dataset** — 585 experimental records
 2. **Current density (j) dataset** — 519 experimental records
 
 These datasets contain the complete curated data used for machine-learning model development and evaluation in the associated research article. A fixed training/test split is not provided. In the study, each dataset was randomly divided into training and testing sets at an 80:20 ratio, and the model evaluation was repeated 100 times using independent random splits.
