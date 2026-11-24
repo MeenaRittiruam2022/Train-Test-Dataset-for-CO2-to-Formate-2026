@@ -4,9 +4,7 @@ This repository provides the experimental datasets developed for the research ar
 
 **A Data-Driven Study of Alloy Electrocatalysts for CO2-to-Formate: Open Experimental Database, Interpretable Machine Learning, and Predictive Platform**
 
-**Preprint:** [arXiv link]
-
-**Journal status:** Submitted to *[Journal Name]*
+**Journal status:** Submitted to .... .
 
 ## About the Dataset
 
@@ -22,7 +20,7 @@ The collected information was organized into a structured format containing:
 Two separate datasets are provided because formate Faradaic efficiency (FEFormate) and current density (j) were not reported for every experimental condition:
 
 1. **FE_Formate dataset** — 585 experimental records
-2. **Current density (j) dataset** — 519 experimental records
+2. **Current density (j_Formate) dataset** — 519 experimental records
 
 These datasets contain the complete curated data used for machine-learning model development and evaluation in the associated research article. A fixed training/test split is not provided. In the study, each dataset was randomly divided into training and testing sets at an 80:20 ratio, and the model evaluation was repeated 100 times using independent random splits.
 
