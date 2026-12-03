@@ -35,15 +35,6 @@ The datasets are openly provided to support:
 
 Users of these datasets should note that the data were collected from published experimental studies and therefore reflect the catalyst systems, experimental conditions, and reporting practices represented in the source literature.
 
-## Associated Research Article
-
-**Title:**  
-*A Data-Driven Study of Alloy Electrocatalysts for CO2-to-Formate: Open Experimental Database, Interpretable Machine Learning, and Predictive Platform*
-
-**Preprint:** [arXiv link]
-
-**Status:** Submitted to *[Journal Name]*
-
 A public web-based predictive platform associated with this study is also available:
 
 https://datadrivenco2hcooh2026.streamlit.app/
@@ -55,9 +46,3 @@ The platform enables individual and batch predictions of FEFormate and current d
 If you use this dataset in your research, please cite the associated article:
 
 Rittiruam, M. *A Data-Driven Study of Alloy Electrocatalysts for CO2-to-Formate: Open Experimental Database, Interpretable Machine Learning, and Predictive Platform.* [Journal information to be updated after publication]
-
-Preprint: [arXiv link]
-
-## License
-
-[soon]
