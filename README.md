@@ -4,7 +4,7 @@ This repository provides the experimental datasets developed for the research ar
 
 **A Data-Driven Study of Alloy Electrocatalysts for CO2-to-Formate: Open Experimental Database, Interpretable Machine Learning, and Predictive Platform**
 
-**Journal status:** Submitted to .... .
+**Journal status:** Submitted to Journal of Alloys and Compounds.
 
 ## About the Dataset
 
