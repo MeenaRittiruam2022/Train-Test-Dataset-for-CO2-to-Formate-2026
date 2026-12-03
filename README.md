@@ -37,7 +37,7 @@ Users of these datasets should note that the data were collected from published 
 
 A public web-based predictive platform associated with this study is also available:
 
-<a herf="https://datadrivenco2hcooh2026.streamlit.app"> https://datadrivenco2hcooh2026.streamlit.app </a>
+<a herf ="https://datadrivenco2hcooh2026.streamlit.app"> https://datadrivenco2hcooh2026.streamlit.app </a>
 
 The platform enables individual and batch predictions of FEFormate and current density for user-defined catalyst compositions and experimental conditions.
 
